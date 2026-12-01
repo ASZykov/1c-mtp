@@ -206,6 +206,7 @@
           </contextMenu>
           <type>InputField</type>
           <readOnly>true</readOnly>
+          <horizontalAlign>Left</horizontalAlign>
           <editMode>Auto</editMode>
           <showInHeader>true</showInHeader>
           <headerHorizontalAlign>Left</headerHorizontalAlign>
